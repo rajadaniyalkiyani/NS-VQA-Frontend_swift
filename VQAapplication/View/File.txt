@@ -1,0 +1,39 @@
+.navigationDestination(for: LoginResponse.self) { user in
+        AssistantHomeView(user: user)
+    }
+    .navigationDestination(isPresented: $isAdmin) {
+        AdminHome()
+    }
+##########
+//class AddRuleViewModel: ObservableObject {
+//
+//    @Published var question: String = ""          // User input
+//    @Published var isLoading: Bool = false        // For showing a spinner
+//    @Published var successMessage: String? = nil  // Success feedback
+//    @Published var errorMessage: String? = nil    // Error feedback
+//
+//    // MARK: - Add Rule Function
+//    func addRule() {
+//        guard !question.isEmpty else {
+//            self.errorMessage = "Please enter a question."
+//            return
+//        }
+//
+//        isLoading = true
+//        errorMessage = nil
+//        successMessage = nil
+//
+//        APIManager.shared.addRule(question: question) { [weak self] result in
+//            guard let self = self else { return }
+//            self.isLoading = false
+//
+//            switch result {
+//            case .success(let message):
+//                self.successMessage = message
+//                self.question = "" // Clear input after success
+//            case .failure(let error):
+//                self.errorMessage = error.localizedDescription
+//            }
+//        }
+//    }
+//}
