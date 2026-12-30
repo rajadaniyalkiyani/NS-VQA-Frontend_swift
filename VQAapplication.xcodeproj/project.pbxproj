@@ -6,6 +6,16 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		5208FB662EF1F0D600502056 /* Picovoice in Frameworks */ = {isa = PBXBuildFile; productRef = 5208FB652EF1F0D600502056 /* Picovoice */; };
+		5208FB6D2EF208B000502056 /* Cobra in Frameworks */ = {isa = PBXBuildFile; productRef = 5208FB6C2EF208B000502056 /* Cobra */; };
+		5208FB862EF2F0C400502056 /* SwiftSpeech in Frameworks */ = {isa = PBXBuildFile; productRef = 5208FB852EF2F0C400502056 /* SwiftSpeech */; };
+		527FC12A2EE5C8CF00D43DE6 /* Porcupine in Frameworks */ = {isa = PBXBuildFile; productRef = 527FC1292EE5C8CF00D43DE6 /* Porcupine */; };
+		527FC12C2EE5C90200D43DE6 /* Porcupine in Frameworks */ = {isa = PBXBuildFile; productRef = 527FC12B2EE5C90200D43DE6 /* Porcupine */; };
+		528E8FC22EB91C3F00BB995B /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 528E8FC12EB91C3F00BB995B /* Kingfisher */; };
+		52F9EE0B2EE9F10200F279A7 /* Picovoice in Frameworks */ = {isa = PBXBuildFile; productRef = 52F9EE0A2EE9F10200F279A7 /* Picovoice */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		526146842E4A0DFD0006C8C0 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -65,6 +75,11 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				5208FB862EF2F0C400502056 /* SwiftSpeech in Frameworks */,
+				5208FB6D2EF208B000502056 /* Cobra in Frameworks */,
+				52F9EE0B2EE9F10200F279A7 /* Picovoice in Frameworks */,
+				527FC12A2EE5C8CF00D43DE6 /* Porcupine in Frameworks */,
+				528E8FC22EB91C3F00BB995B /* Kingfisher in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -72,6 +87,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				5208FB662EF1F0D600502056 /* Picovoice in Frameworks */,
+				527FC12C2EE5C90200D43DE6 /* Porcupine in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -91,6 +108,7 @@
 				526146752E4A0DF90006C8C0 /* VQAapplication */,
 				526146862E4A0DFD0006C8C0 /* VQAapplicationTests */,
 				526146902E4A0DFD0006C8C0 /* VQAapplicationUITests */,
+				528E8FC02EB91C3F00BB995B /* Frameworks */,
 				526146742E4A0DF90006C8C0 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -103,6 +121,13 @@
 				5261468D2E4A0DFD0006C8C0 /* VQAapplicationUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		528E8FC02EB91C3F00BB995B /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -125,6 +150,11 @@
 			);
 			name = VQAapplication;
 			packageProductDependencies = (
+				528E8FC12EB91C3F00BB995B /* Kingfisher */,
+				527FC1292EE5C8CF00D43DE6 /* Porcupine */,
+				52F9EE0A2EE9F10200F279A7 /* Picovoice */,
+				5208FB6C2EF208B000502056 /* Cobra */,
+				5208FB852EF2F0C400502056 /* SwiftSpeech */,
 			);
 			productName = VQAapplication;
 			productReference = 526146732E4A0DF90006C8C0 /* VQAapplication.app */;
@@ -148,6 +178,8 @@
 			);
 			name = VQAapplicationTests;
 			packageProductDependencies = (
+				527FC12B2EE5C90200D43DE6 /* Porcupine */,
+				5208FB652EF1F0D600502056 /* Picovoice */,
 			);
 			productName = VQAapplicationTests;
 			productReference = 526146832E4A0DFD0006C8C0 /* VQAapplicationTests.xctest */;
@@ -208,6 +240,13 @@
 			);
 			mainGroup = 5261466A2E4A0DF90006C8C0;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				528E8FBC2EB81F1100BB995B /* XCRemoteSwiftPackageReference "Kingfisher" */,
+				527FC1242EE5C5AD00D43DE6 /* XCRemoteSwiftPackageReference "porcupine" */,
+				52F9EE092EE9F10200F279A7 /* XCRemoteSwiftPackageReference "picovoice" */,
+				5208FB6B2EF208B000502056 /* XCRemoteSwiftPackageReference "cobra" */,
+				5208FB842EF2F0C400502056 /* XCRemoteSwiftPackageReference "SwiftSpeech" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 526146742E4A0DF90006C8C0 /* Products */;
 			projectDirPath = "";
@@ -406,6 +445,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"VQAapplication/Preview Content\"";
@@ -413,11 +453,16 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = VQAapplication/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need access to your camera to take photos";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "This app requires access to devices on your local network.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "We need microphone access to record audio for transcription.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "This app needs to recognize your speech to help you ask questions.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -436,6 +481,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"VQAapplication/Preview Content\"";
@@ -443,11 +489,16 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = VQAapplication/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need access to your camera to take photos";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "This app requires access to devices on your local network.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "We need microphone access to record audio for transcription.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "This app needs to recognize your speech to help you ask questions.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -569,6 +620,87 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		5208FB6B2EF208B000502056 /* XCRemoteSwiftPackageReference "cobra" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Picovoice/cobra.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.0.0;
+			};
+		};
+		5208FB842EF2F0C400502056 /* XCRemoteSwiftPackageReference "SwiftSpeech" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Cay-Zhang/SwiftSpeech";
+			requirement = {
+				branch = master;
+				kind = branch;
+			};
+		};
+		527FC1242EE5C5AD00D43DE6 /* XCRemoteSwiftPackageReference "porcupine" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Picovoice/porcupine.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.0.4;
+			};
+		};
+		528E8FBC2EB81F1100BB995B /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.6.1;
+			};
+		};
+		52F9EE092EE9F10200F279A7 /* XCRemoteSwiftPackageReference "picovoice" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Picovoice/picovoice";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.0.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		5208FB652EF1F0D600502056 /* Picovoice */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 52F9EE092EE9F10200F279A7 /* XCRemoteSwiftPackageReference "picovoice" */;
+			productName = Picovoice;
+		};
+		5208FB6C2EF208B000502056 /* Cobra */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5208FB6B2EF208B000502056 /* XCRemoteSwiftPackageReference "cobra" */;
+			productName = Cobra;
+		};
+		5208FB852EF2F0C400502056 /* SwiftSpeech */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5208FB842EF2F0C400502056 /* XCRemoteSwiftPackageReference "SwiftSpeech" */;
+			productName = SwiftSpeech;
+		};
+		527FC1292EE5C8CF00D43DE6 /* Porcupine */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 527FC1242EE5C5AD00D43DE6 /* XCRemoteSwiftPackageReference "porcupine" */;
+			productName = Porcupine;
+		};
+		527FC12B2EE5C90200D43DE6 /* Porcupine */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 527FC1242EE5C5AD00D43DE6 /* XCRemoteSwiftPackageReference "porcupine" */;
+			productName = Porcupine;
+		};
+		528E8FC12EB91C3F00BB995B /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 528E8FBC2EB81F1100BB995B /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+		52F9EE0A2EE9F10200F279A7 /* Picovoice */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 52F9EE092EE9F10200F279A7 /* XCRemoteSwiftPackageReference "picovoice" */;
+			productName = Picovoice;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 5261466B2E4A0DF90006C8C0 /* Project object */;
 }
