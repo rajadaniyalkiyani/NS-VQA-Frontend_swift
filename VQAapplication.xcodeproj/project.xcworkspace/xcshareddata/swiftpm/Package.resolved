@@ -1,0 +1,69 @@
+{
+  "originHash" : "acb172d406b9b90b9dba74be7bf9638900653a20f44c3df05fb57c9be762e313",
+  "pins" : [
+    {
+      "identity" : "cobra",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Picovoice/cobra.git",
+      "state" : {
+        "revision" : "4f68a9b85cafc4b63209445060e538bdf8032c0e",
+        "version" : "3.0.0"
+      }
+    },
+    {
+      "identity" : "ios-voice-processor",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Picovoice/ios-voice-processor.git",
+      "state" : {
+        "revision" : "083c02aed9a890400d647fd357f8a505bf672f58",
+        "version" : "1.2.0"
+      }
+    },
+    {
+      "identity" : "kingfisher",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/onevcat/Kingfisher.git",
+      "state" : {
+        "revision" : "4d75de347da985a70c63af4d799ed482021f6733",
+        "version" : "8.6.1"
+      }
+    },
+    {
+      "identity" : "picovoice",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Picovoice/picovoice",
+      "state" : {
+        "revision" : "c5182d32c450228076fe7b962339d075733b57cb",
+        "version" : "3.0.3"
+      }
+    },
+    {
+      "identity" : "porcupine",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Picovoice/porcupine.git",
+      "state" : {
+        "revision" : "08829fb824adee8aec1eb96c235c59f6cabc144a",
+        "version" : "3.0.4"
+      }
+    },
+    {
+      "identity" : "rhino",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Picovoice/rhino.git",
+      "state" : {
+        "revision" : "0f5edd1b0b9b6fd9851900d66fa73979aa189feb",
+        "version" : "3.0.2"
+      }
+    },
+    {
+      "identity" : "swiftspeech",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Cay-Zhang/SwiftSpeech",
+      "state" : {
+        "branch" : "master",
+        "revision" : "6e41f289f5ccc1751ef5674972d46b48b326c4c6"
+      }
+    }
+  ],
+  "version" : 3
+}
